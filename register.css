@@ -1,0 +1,110 @@
+/* HERO SECTION */
+.hero-register {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  background: url("img/heroimage.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  width: 80%;
+  max-width: 750px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.hero-content p {
+  font-size: 19px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* FORM SECTION */
+.register-form-section {
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* OVERRIDING ZOHO DEFAULT UGLY BOX STYLES */
+#customForm,
+#customForm > div,
+#customForm img {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#customForm > div {
+  width: 100% !important;
+  height: auto !important;
+}
+
+/* Inputs */
+#customForm input[type="text"],
+#customForm input[type="email"],
+#EMBED_FORM_EMAIL_LABEL,
+#FIRSTNAME {
+  background: #f3f3f3 !important;
+  border: 1px solid #ccc !important;
+  border-radius: 8px !important;
+  padding: 12px 15px !important;
+  width: 100% !important;
+  font-size: 16px !important;
+  color: #333 !important;
+}
+
+/* Submit button */
+#zcWebOptin {
+  background: #27ae60 !important;
+  border-radius: 50px !important;
+  width: 100% !important;
+  padding: 14px 0 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: white !important;
+  border: none !important;
+}
+
+#zcWebOptin:hover {
+  background: #1e874b !important;
+}
+
+/* Titles */
+#customForm div[style*="font-size: 24px"] {
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  color: #0a6c3b !important;
+}
+
+#customForm div[style*="font-size: 13px"] {
+  font-size: 16px !important;
+  color: #444 !important;
+  margin-bottom: 30px !important;
+}
